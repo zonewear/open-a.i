@@ -31,7 +31,7 @@ function renderProducts(collection = "All") {
     <article class="product-card">
       <button class="product-photo" type="button" data-product="${product.id}" aria-label="View ${product.name} in ${product.color}">
         <img src="/images/${product.image}" alt="${product.name} in ${product.color}" loading="lazy" width="600" height="750">
-        <span class="product-label">${product.collection.toUpperCase()}</span><span class="product-arrow" aria-hidden="true">↗</span>
+        <span class="product-label">${product.collection.toUpperCase()}</span><span class="product-arrow" aria-hidden="true">↗︎</span>
       </button>
       <div class="product-info"><div><button class="product-title" type="button" data-product="${product.id}">${product.name}</button><p>${product.color}</p></div><span class="color-dot ${toneClass(product)}" aria-hidden="true"></span></div>
     </article>`,
@@ -66,7 +66,7 @@ function renderBag() {
           return `<article class="bag-item"><img src="/images/${product.image}" alt="${product.name} in ${product.color}" width="85" height="105"><div><h3>${product.name}</h3><p>${product.color}</p><button class="remove-item" type="button" data-remove="${id}" aria-label="Remove ${product.name} in ${product.color}">Remove</button></div></article>`;
         })
         .join("")
-    : '<div class="empty-bag"><span aria-hidden="true">✳</span><p>Your next rotation starts here.</p><small>Explore the collection and save your favorites.</small></div>';
+    : '<div class="empty-bag"><span aria-hidden="true">✳︎</span><p>Your next rotation starts here.</p><small>Explore the collection and save your favorites.</small></div>';
 }
 
 function persistBag() {
