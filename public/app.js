@@ -66,7 +66,7 @@ function renderBag() {
           return `<article class="bag-item"><img src="/images/${product.image}" alt="${product.name} in ${product.color}" width="85" height="105"><div><h3>${product.name}</h3><p>${product.color}</p><button class="remove-item" type="button" data-remove="${id}" aria-label="Remove ${product.name} in ${product.color}">Remove</button></div></article>`;
         })
         .join("")
-    : '<div class="empty-bag"><span aria-hidden="true">✶</span><p>Your next rotation starts here.</p><small>Explore the collection and save your favorites.</small></div>';
+    : '<div class="empty-bag"><span aria-hidden="true"><svg class="mindset-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M2 12h20M5 5l14 14M5 19 19 5"/></svg></span><p>Your next rotation starts here.</p><small>Explore the collection and save your favorites.</small></div>';
 }
 
 function persistBag() {

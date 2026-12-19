@@ -187,6 +187,12 @@ h1 > span {
   display: block;
   color: #727e4c;
 }
+.mindset-icon {
+  width: 1em;
+  height: 1em;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
 .arrow-icon {
   width: 1em;
   height: 1em;
