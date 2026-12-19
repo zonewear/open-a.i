@@ -187,13 +187,13 @@ h1 > span {
   display: block;
   color: #727e4c;
 }
-h1 > span::after {
-  content: "↗︎";
-  font-family: Arial, sans-serif;
-  font-size: 0.65em;
-  display: inline-block;
-  margin-left: 12px;
-  vertical-align: top;
+.arrow-icon {
+  width: 1em;
+  height: 1em;
+  vertical-align: middle;
+}
+.arrow-down {
+  transform: rotate(90deg);
 }
 .hero-copy > p {
   font-size: 14px;
