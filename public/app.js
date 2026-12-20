@@ -1,4 +1,7 @@
+import { injectSpeedInsights } from "@vercel/speed-insights";
 import { products, filterProducts, readBag, saveBag } from "./catalog.js";
+
+injectSpeedInsights();
 
 const $ = (selector) => document.querySelector(selector);
 // Accessing localStorage itself can throw in restricted browser contexts.
